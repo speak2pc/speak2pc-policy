@@ -1,6 +1,6 @@
-# Speak2PC Legal Documents
+# Say2PC Legal Documents
 
-This repository hosts the official legal documents for the Speak2PC Android application.
+This repository hosts the official legal documents for the Say2PC Android application.
 
 ## Documents
 
