@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How Say2PC works</title>
 <link rel="canonical" href="https://speak2pc.github.io/speak2pc-policy/how-it-works.html">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="icon-192.png">
+
 <style>
   :root{
     --ivory:#F5F2EC; --card:#FFFFFF; --tile:#FAFAF8;
@@ -223,7 +222,7 @@
   <div class="wifi-note">
     <span class="em">🔗</span>
     <div>
-      <span>Connect phone and PC — any one of these works:</span>
+      <span>Start with the Windows companion. Choose one way to connect your phone and PC:</span>
       <div class="conn-options">
         <div class="conn-opt"><span class="co-em">📶</span><span>Same Wi-Fi <span class="co-sub">· both on the same network</span></span></div>
         <div class="conn-opt"><span class="co-em">📱</span><span>Phone hotspot <span class="co-sub">· PC joins your phone's hotspot</span></span></div>
@@ -232,7 +231,7 @@
     </div>
   </div>
 
-  <!-- 4 steps -->
+  <h2>First setup: Windows companion</h2>
   <div class="step">
     <div class="step-num">1</div>
     <div class="step-body">
@@ -323,10 +322,10 @@
         <b>🪄 Polish</b> fixes grammar · <b>✦✎ AI</b> writes for you ·
         <b>⇄ Translate</b> changes language.</p></div>
   </div>
-  <div class="ai-free">Free · your key is saved only on this phone</div>
+  <div class="ai-free">Optional · your phone sends your key to Google to authenticate requests. Google usage limits and charges may apply.</div>
 
   <!-- Troubleshooting -->
-  <h2>Not working?</h2>
+  <h2>Network connection troubleshooting</h2>
   <div class="fix">
     <div class="fix-row"><span class="em">🔗</span>
       <p><b>Check the connection.</b> Phone and PC must be linked one way:
@@ -344,7 +343,24 @@
       <p><b>Mic not hearing you?</b> Allow the microphone permission when the app asks.</p></div>
   </div>
 
-  <footer>Your voice never leaves your local connection. <b>Encrypted</b> phone ↔ PC. No account needed.</footer>
+  <section id="bluetooth"><h2>Optional: use your phone as a Bluetooth keyboard</h2>
+      <p>On supported Android phones, Say2PC can act as a Bluetooth keyboard. You can skip the Windows companion, shared network and QR code.</p>
+      <ol>
+        <li>Turn on Bluetooth on both devices. On the phone, open the PC connection settings, tap <strong>Bluetooth</strong> and turn on <strong>Use Bluetooth</strong>.</li>
+        <li>For a new PC, tap <strong>Pair from Windows</strong>. Allow <strong>Nearby devices</strong> and phone visibility if prompted. On Windows, open Bluetooth settings, choose <strong>Add device → Bluetooth</strong>, select your phone and confirm the matching code. If already paired, tap <strong>Choose paired PC</strong> on the phone and select your computer.</li>
+        <li>Wait for <strong>Connected to</strong> and your PC’s name. Select the matching Windows input layout below.</li>
+        <li>Click in a Windows text field, keep Say2PC in the foreground and send a short phrase. If the connection drops, check what appeared before sending again. Bluetooth keystrokes are not replayed after reconnection.</li>
+      </ol>
+      <p>The phone’s dictation language controls speech recognition. Windows uses the active keyboard layout to interpret Bluetooth keystrokes. You can keep your usual Windows display language. Press <strong>Windows key + Space</strong> to switch between installed input layouts.</p>
+      <ul>
+        <li><strong>English:</strong> Choose English dictation on the phone and the <strong>US</strong> keyboard layout on Windows.</li>
+        <li><strong>Marathi or Hindi:</strong> Choose the spoken language on the phone. Clear <strong>Use English (US) keys for other dictation languages</strong>, select <strong>Marathi (INSCRIPT)</strong> on Windows and turn on <strong>Num Lock</strong>. If that layout is missing, add it in Windows language and keyboard settings.</li>
+        <li><strong>Other scripts and emoji:</strong> Use the Windows companion for these. The English override sends only characters the US key mapping supports. It does not translate your text.</li>
+      </ul>
+      <p>If the phone reports that keyboard mode is unavailable or you need an unsupported character, turn off <strong>Use Bluetooth</strong> and follow the Windows companion setup at the top of this guide.</p>
+  </section>
+
+  <footer>Your Android speech provider may process audio online. Pair on a network you control. Say2PC does not require an account.</footer>
   <div class="foot-links">
     <a href="https://speak2pc.github.io/speak2pc-policy/privacy-policy.html">Privacy Policy</a> ·
     <a href="https://speak2pc.github.io/speak2pc-policy/terms-and-conditions.html">Terms &amp; Conditions</a>

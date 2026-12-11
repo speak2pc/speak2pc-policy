@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terms &amp; Conditions — Say2PC</title>
 <link rel="canonical" href="https://speak2pc.github.io/speak2pc-policy/terms-and-conditions.html">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="icon-192.png">
+
 <style>
   :root{--ink:#0b1220;--muted:#5b6472;--rule:#e5e8ee;--accent:#1856c9;--bg:#ffffff;}
   *{box-sizing:border-box;}
@@ -27,7 +26,7 @@
 <body>
 <main>
   <h1>Terms &amp; Conditions</h1>
-  <p class="meta">Say2PC (package: <code>com.speak2pc.app</code>) · Effective date: July 5, 2026</p>
+  <p class="meta">Say2PC (package: <code>com.speak2pc.app</code>) · Effective date: July 5, 2026 · Last updated: December 11, 2026</p>
 
   <h2>1. Acceptance of these Terms</h2>
   <p>These Terms &amp; Conditions ("Terms") are an agreement between you and
@@ -38,9 +37,7 @@
   <h2>2. What the App is</h2>
   <p>The App converts your speech into text using your device's speech recognition service and
   transmits that text directly to a computer you designate, over a shared Wi-Fi network,
-  phone hotspot, or USB connection. The App can also extract text from photos you select, using
-  on-device text recognition. A companion receiver
-  program must be running on that computer. The App is a productivity tool; it is not a medical,
+  phone hotspot, or USB tethering. The local scanner recognizes text from your camera or a photo you choose. Bluetooth keyboard mode can also enter text on a paired computer. For Wi-Fi, hotspot or USB delivery, run the <a href="https://github.com/speak2pc/Speak2PC-Desktop/releases/latest/download/Say2PC.exe">Say2PC Windows companion</a> on the intended computer. See <a href="https://speak2pc.github.io/speak2pc-policy/how-it-works.html">How Say2PC works</a> for setup. The App is a productivity tool; it is not a medical,
   legal, emergency, or accessibility-certified device.</p>
 
   <h2>3. License</h2>
@@ -57,8 +54,7 @@
     <li><strong>Trademarks.</strong> "Say2PC" and the App's logo are our trade names/marks. You
         may not use them without our prior written permission, except to accurately refer to the App.</li>
     <li><strong>Your content.</strong> You own the text you dictate, extract, or create with the
-        App. Because your content is processed on your device and sent only to your own computer,
-        we do not receive it and claim no rights in it.</li>
+        App. We claim no rights in that content. Optional AI actions send content to Google as described in section 10.</li>
     <li><strong>Feedback.</strong> If you send us suggestions, bug reports, or other feedback, you
         grant us a perpetual, irrevocable, royalty-free license to use it to improve the App,
         without any obligation to you.</li>
@@ -81,13 +77,14 @@
     <li>You are responsible for the accuracy of the computer address (IP) you configure and for
         making sure the receiving computer belongs to you or someone who has authorized you.</li>
     <li>You are responsible for the security of the connection you use (Wi-Fi network, hotspot, or
-        USB). Using untrusted or public networks is at your own risk.</li>
+        USB tethering). Pair on a trusted network. The current companion exchanges its pairing key without authenticating the peer. Check the active PC window before sending.</li>
+    <li>In Bluetooth keyboard mode, pair only with a computer you control or have permission to use. Confirm the pairing code and focus the intended text field. If the connection drops, check the last text entered before resending. Device and Windows keyboard layout support affect which characters you can type.</li>
     <li>You are responsible for reviewing dictated text before relying on it or sending it onward.
         Speech recognition can and does make mistakes.</li>
   </ul>
 
   <h2>7. Usage limits and availability</h2>
-  <p>The App may enforce daily usage limits (for example, on dictation time or word count) and may
+  <p>The current release has no subscription or daily dictation cap. Future versions may enforce daily usage limits (for example, on dictation time or word count) and may
   change these limits, add or remove features, or update the App at any time. Certain features
   depend on your device, its speech services, and Android version, and may not be available on all
   devices. Online speech recognition requires an internet connection and depends on third-party
@@ -132,14 +129,14 @@
 
   <h2>10. Optional AI features and your API key</h2>
   <p>The App offers optional features powered by Google's Gemini API. These features require you to
-  supply <strong>your own Gemini API key</strong> and are entirely optional. By using them you
+  supply <strong>your own Gemini API key</strong> and an internet connection. An AI action sends your instruction and relevant text, a selected document excerpt or a captured photo directly to Google. If the local scanner cannot open, the app asks before offering the Gemini photo capture. By using these features you
   agree that:</p>
   <ul>
     <li>you are solely responsible for obtaining the key, keeping it secure, and for all activity
         and charges incurred under your key or your Google account;</li>
     <li>your use of the Gemini API is subject to Google's applicable terms and policies, and you
         are responsible for complying with them;</li>
-    <li>the key is stored locally on your device; we do not receive it and cannot recover, rotate,
+    <li>your phone stores the key encrypted and sends it to Google to authenticate requests. We do not receive it and cannot recover, rotate,
         or revoke it for you;</li>
     <li>WE ACCEPT NO LIABILITY OR RESPONSIBILITY FOR ANY MISUSE, DISCLOSURE, OR COMPROMISE OF YOUR
         API KEY, FOR ANY COSTS OR CHARGES ARISING FROM ITS USE, OR FOR ANY ACTIONS TAKEN BY THIRD

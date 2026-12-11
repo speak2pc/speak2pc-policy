@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Say2PC</title>
 <link rel="canonical" href="https://speak2pc.github.io/speak2pc-policy/privacy-policy.html">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="icon-192.png">
+
 <style>
   :root{--ink:#0b1220;--muted:#5b6472;--rule:#e5e8ee;--accent:#1856c9;--bg:#ffffff;}
   *{box-sizing:border-box;}
@@ -33,15 +32,11 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Say2PC (package: <code>com.speak2pc.app</code>) · Effective date: July 5, 2026 · Last updated: July 5, 2026</p>
+  <p class="meta">Say2PC (package: <code>com.speak2pc.app</code>) · Effective date: July 5, 2026 · Last updated: December 11, 2026</p>
 
   <div class="box">
     <strong>Summary in plain words</strong>
-    Say2PC turns your speech into text and sends that text directly from your phone to your own
-    computer over your local network. We (the developer) do not operate any server, do not collect
-    your voice or your text, and cannot see what you dictate. Speech recognition is performed by
-    your device's speech service (typically provided by Google), which is governed by its own
-    privacy policy.
+    Say2PC sends text to the Windows PC you select. Your Android speech provider processes microphone audio and may use an online service. The image scanner reads text on your phone. When you use an optional Gemini feature, Google receives the content needed for that request.
   </div>
 
   <h2>1. Who we are</h2>
@@ -53,22 +48,12 @@
 
   <h2>2. What the App does with your data</h2>
 
-  <h3>2.1 Microphone and speech</h3>
-  <ul>
-    <li>The App accesses your microphone <strong>only while you actively use dictation</strong>
-        (after you tap the microphone button and grant the microphone permission).</li>
-    <li>Your speech is converted to text by your device's <strong>system speech recognition
-        service</strong> (on most devices this is provided by Google). When online recognition is
-        used, audio is transmitted to that provider's servers for processing. When the App's
-        "on-device / offline" option is enabled and supported by your device, recognition is
-        performed locally on your phone.</li>
-    <li>The App itself does <strong>not record, save, or upload audio</strong>. No audio ever
-        reaches any server operated by us.</li>
-  </ul>
+  <h3>2.1 Microphone and speech</h3><p>When you start dictation, the app delivers microphone audio to your Android speech recognition provider, which returns text. Say2PC does not save a recording of your dictation. The provider may process audio online. Prefer offline recognition requests local processing when available. Availability depends on the provider, device and language.</p>
 
-  <h3>2.2 Transcribed text</h3>
+  <h3>2.2 Sending text to your PC</h3>
+  <p>In Bluetooth keyboard mode, the phone sends keystrokes to the paired computer while Say2PC is in the foreground. The active Windows application receives the input. Interrupted Bluetooth sends are not queued for replay. The following details apply to network delivery through the Windows companion.</p>
   <ul>
-    <li>The text produced from your speech is sent <strong>directly from your phone to the
+    <li>When you use network delivery, Say2PC sends the text <strong>directly from your phone to the
         computer you configured</strong>, over a direct local connection between the two devices
         (shared Wi-Fi network, phone hotspot, or USB), using the address you entered or scanned
         via QR code.</li>
@@ -78,33 +63,17 @@
         device only</strong> so it can be delivered later. You can delete it at any time.</li>
   </ul>
 
-  <h3>2.3 Data stored on your device</h3>
-  <p>To function, the App stores the following information locally on your phone. None of it is
-  transmitted to us:</p>
-  <ul>
-    <li>App settings (selected language, toggles such as smart formatting, verbatim mode, text size);</li>
-    <li>the IP address of your computer that you entered;</li>
-    <li>your saved quick phrases;</li>
-    <li>learned corrections: short word pairs derived from edits you make to dictated text, used
-        only to improve your future dictation accuracy on your device;</li>
-    <li>daily usage counters (dictation time and word counts) used to enforce in-app usage limits;</li>
-    <li>temporarily queued messages that could not yet be delivered to your computer.</li>
-  </ul>
+  <h3>2.3 Data on your phone</h3><p>The app saves preferences, PC addresses and pairing keys, drafts, pending deliveries and recovery records, quick phrases, learned corrections, recent AI commands and usage counters. Counters are shown in the usage screen. The current release has no daily cap. The phone protects saved pairing keys and the personal Gemini credential with Android Keystore.</p>
 
-  <h3>2.4 Camera and QR pairing</h3>
-  <p>The App can use your camera to scan a QR code displayed by the companion program on your
-  computer, purely as a shortcut for entering connection details. Scanning happens entirely on
-  your device; the App does not take, save, or upload any photo or video, and the camera is used
-  only while the QR scanner screen is open.</p>
+  <h3>2.4 Camera and QR pairing</h3><p>The QR scanner reads the PC address from the companion’s code on your phone. The same camera permission also supports document scanning and a camera capture you choose for Gemini. These uses are described below.</p>
 
   <h3>2.5 Optional AI features (your own Gemini API key)</h3>
   <p>The App includes optional AI-powered features (for example, AI voice commands) that use
   Google's Gemini API. These features are <strong>off by default</strong> and work only if you
   choose to enter <strong>your own Gemini API key</strong>:</p>
   <ul>
-    <li>Your API key is stored <strong>only on your device</strong>. It is never sent to us, and we
-        have no access to it.</li>
-    <li>When you invoke an AI feature, the relevant text or command is sent from your device
+    <li>Say2PC stores your personal API key encrypted on the phone and sends it to Google to authenticate Gemini requests. The developer has no access to your saved key.</li>
+    <li>When you invoke an AI feature, your instruction, relevant text, selected document text or a captured photo is sent from your device
         <strong>directly to Google's Gemini API</strong> using your key. That processing is
         governed by Google's own terms and privacy policy (see
         <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API Terms</a> and the
@@ -116,25 +85,9 @@
         from the App at any time in its settings.</li>
   </ul>
 
-  <h3>2.6 Text from photos (OCR)</h3>
-  <p>The App can extract text from a photo you choose from your gallery. This happens
-  <strong>entirely on your device</strong> using on-device text recognition:</p>
-  <ul>
-    <li>Only the image you explicitly select is accessed; the App does not browse, scan, or index
-        your photo library.</li>
-    <li>The image is processed locally and is <strong>never uploaded</strong> to us or to any
-        server as part of this feature. The App does not keep a copy of the image.</li>
-    <li>The extracted text is treated like any other text in the App: you can edit it and send it
-        to your own computer, as described in section 2.2.</li>
-  </ul>
+  <h3>2.6 Camera and gallery text recognition</h3><p>The local scanner uses Google ML Kit to recognize text in camera frames or in a single photo selected with Android’s photo picker. Image recognition happens on your phone. You can review the recognized text or send selected text to your PC. Google Play services may download recognition models. ML Kit sends Google SDK identifiers, device information, usage and performance diagnostics. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosures</a>.</p><p>If the on-device scanner cannot open, the app offers a separate Gemini camera option. It asks before opening the camera and explains that taking a photo sends the image to Google. Cancelling that prompt leaves the camera closed. A confirmed capture uses a temporary private file, which the app cleans up after reading or cancellation.</p>
 
-  <h3>2.7 What we do NOT do</h3>
-  <ul>
-    <li>We do not require or create user accounts.</li>
-    <li>We do not collect, store, sell, or share your personal data.</li>
-    <li>We do not show third-party advertising.</li>
-    <li>We do not use third-party analytics or tracking SDKs.</li>
-  </ul>
+  <h3>2.7 Accounts and advertising</h3><p>Say2PC requires no Say2PC account and shows no third-party ads. We do not sell personal data. The provider and SDK processing described above also applies when you use those features without an app account.</p>
 
   <h3>2.8 Purchases (if offered in the future)</h3>
   <p>The App is currently free. If we later offer paid features or subscriptions, payments will be
@@ -144,46 +97,13 @@
   handling of payment data is governed by the
   <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
 
-  <h2>3. Permissions the App requests</h2>
-  <table>
-    <tr><th>Permission</th><th>Why it is needed</th></tr>
-    <tr><td>Microphone (RECORD_AUDIO)</td>
-        <td>To capture your speech for dictation while you use the mic. Never used in the background.</td></tr>
-    <tr><td>Network / Internet</td>
-        <td>(a) To let the system speech service perform online recognition; (b) to send transcribed
-        text directly to your own computer over the connection you choose — shared Wi-Fi network,
-        phone hotspot, or USB connection.</td></tr>
-    <tr><td>Camera (CAMERA)</td>
-        <td>Used only to scan the QR code shown by the companion program on your computer, to set up
-        the connection quickly. Camera frames are processed on your device in real time for QR
-        detection only; no photos or videos are captured, stored, or transmitted.</td></tr>
-    <tr><td>Photos / gallery access</td>
-        <td>Used only when you choose a photo for text extraction (OCR). Access is limited to the
-        image you select (via the system photo picker where available). Recognition runs on your
-        device; the image is not uploaded or stored by the App.</td></tr>
-  </table>
+  <h2>3. Permissions and selected files</h2><p>If you choose Bluetooth keyboard mode, Say2PC uses nearby devices permission to connect to a paired computer and can ask Android to make your phone visible for pairing. Text you send in this mode reaches the selected computer as keyboard input.</p><ul><li><strong>Microphone and audio settings.</strong> Capture dictation and select an available audio route while you use the microphone.</li><li><strong>Camera.</strong> Read the companion’s QR code, recognize text on the phone or take a photo for an optional Gemini request.</li><li><strong>Network and connection state.</strong> Discover and communicate with the selected PC, access Gemini when requested, and support Google Play services and ML Kit.</li><li><strong>Photo and document pickers.</strong> You choose the individual file. A gallery image goes to the local OCR scanner. Text read from a document chosen for an AI action goes to Google.</li></ul>
 
-  <h2>4. Third-party processing</h2>
-  <p>Speech-to-text conversion is performed by the speech recognition service installed on your
-  device, most commonly Google's speech services. Their processing of your audio is governed by
-  their own terms and privacy policy, for example the
-  <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.
-  Enabling the App's offline/on-device recognition option (where supported) keeps recognition on
-  your phone.</p>
+  <h2>4. Third-party processing</h2><p>Your Android speech provider handles dictation, Google ML Kit handles scanner diagnostics and Google Gemini processes optional AI requests. Each provider handles data it receives under its own terms. For network delivery, the Windows companion places the delivered text in the active application using the PC clipboard. That application may retain what you enter.</p>
 
-  <h2>5. Data retention and deletion</h2>
-  <ul>
-    <li>All App data listed in section 2.3 lives on your device and remains there until you delete it.</li>
-    <li>You can delete it at any time by: using the App's built-in reset/wipe option; clearing the
-        App's data in Android Settings; or uninstalling the App.</li>
-    <li>Because we hold no copy of your data, there is nothing for us to delete on a server. If you
-        nevertheless contact us with a deletion request, we will confirm this and assist where possible.</li>
-  </ul>
+  <h2>5. Retention and deletion</h2><p>The app keeps drafts and pending or uncertain deliveries on your phone for editing and recovery. Use <strong>Delete all data</strong> and confirm the deletion to clear app-owned local data, including credentials and temporary files. Reset settings changes preferences and keeps personal data such as pairing records and quick phrases. Clearing Android app storage or uninstalling also clears local app data.</p><p>Copies already sent to the PC, exported files, gallery originals and data held by external providers are managed separately. Removing a saved API key from the phone does not revoke it at Google. Revoke the key in your Google account if needed.</p>
 
-  <h2>6. Security</h2>
-  <p>Text is transmitted only within your own local network to the computer you designate. You are
-  responsible for the security of your local network and of the receiving computer. We recommend
-  using the App on trusted, password-protected Wi-Fi networks.</p>
+  <h2>6. Security</h2><p>Choose a PC and a network you control. The current companion encrypts text but exchanges its pairing key over the local network without authenticating the peer. Someone who can observe pairing may obtain the key, and a reachable peer may send input to the PC. Use Review mode to check the text and focus the intended PC window before sending.</p>
 
   <h2>7. Children</h2>
   <p>The App is not directed at children under 13 (or the equivalent minimum age in your
@@ -193,9 +113,7 @@
 
   <h2>8. Your rights</h2>
   <p>Depending on where you live (e.g., under the GDPR in the EEA/UK or similar laws elsewhere),
-  you may have rights to access, correct, delete, or restrict processing of personal data. Because
-  the App stores data only on your own device and we collect none, you can exercise these rights
-  directly through your device as described in section 5. For anything else, contact us at
+  you may have rights to access, correct, delete, or restrict processing of personal data. See section 5 to delete local data. For information held by a speech or AI provider, contact that provider. For anything else, contact us at
   help.speak2pc@gmail.com.</p>
 
   <h2>9. Changes to this policy</h2>
